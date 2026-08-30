@@ -1,0 +1,25 @@
+{
+  "name": "noble-enterprises-whatsapp-saas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-Tenant WhatsApp Marketing & Campaign Management SaaS Platform with @whiskeysockets/baileys",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "pino": "^9.5.0",
+    "qrcode": "^1.5.4",
+    "xlsx": "^0.18.5"
+  }
+}
